@@ -21,4 +21,4 @@ Can a coding agent read less and still fix the issue? Our NLP course team built 
 
 The trade-off depended on the benchmark. We solved two more issues on Lite and four fewer on Verified. On Lite, setup time also increased, so token savings didn’t translate into faster runs.
 
-[Experiment notes (中文)](https://github.com/puffktenking-art/enhanced-mini-swe-agent/blob/main/docs/FINAL_RESULTS_ZH.md) · [My commits](https://github.com/puffktenking-art/enhanced-mini-swe-agent/commits/main/?author=wsy2222)
+[Experiment notes (中文)](https://github.com/puffktenking-art/enhanced-mini-swe-agent/blob/main/docs/FINAL_RESULTS_ZH.md) · [My commits](https://github.com/puffktenking-art/enhanced-mini-swe-agent/commits/main/?author=SiyueWang26)
